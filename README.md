@@ -17,8 +17,6 @@ finds the fastest DNS resolver for your own connection, then applies it in one c
 - Arabic interface with full right-to-left layout
 - No telemetry, no account, no root
 
-<img width="1366" height="768" alt="dnsrace EN" src="https://github.com/user-attachments/assets/b6d19698-d902-47fa-9d23-7fc6b1cabf09" />
-
 ## Open source
 
 Merged pull requests:
@@ -35,6 +33,6 @@ Merged pull requests:
 | :--- | :--- |
 | Languages | Rust, Bash, Zsh |
 | Linux | CachyOS, KDE Plasma, Wayland, systemd |
-| Windows on Linux | Wine, Proton, DXVK, WineD3D, D7VK, DxWrapper |
+| Compatibility layers | Wine, Proton, DXVK, WineD3D, D7VK, DxWrapper |
 | Networking | DNS (UDP, TCP, DoT, DoH), DNSSEC, NetworkManager, systemd-resolved |
 | Tooling | Cargo, Git, AppImage |
