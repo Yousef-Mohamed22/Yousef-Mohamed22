@@ -2,14 +2,14 @@
 
 I write Rust, contribute to Linux gaming tools, and test and debug the layers that run Windows software on Linux: Wine, Proton, DXVK, WineD3D, D7VK and DxWrapper. I use CachyOS with KDE Plasma on Wayland.
 
-## dnsrace
+## [dnsrace](https://github.com/Yousef-Mohamed22/dnsrace)
 
 [![Release](https://img.shields.io/github/v/release/Yousef-Mohamed22/dnsrace?style=flat-square&labelColor=0E2A33&color=00A8A8)](https://github.com/Yousef-Mohamed22/dnsrace/releases/latest)
 ![Language: Rust](https://img.shields.io/badge/Language-Rust-00A8A8?style=flat-square&logo=rust&logoColor=white&labelColor=0E2A33)
 ![Platforms](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20macOS%20%7C%20Android-00A8A8?style=flat-square&labelColor=0E2A33)
 ![License: MIT](https://img.shields.io/badge/License-MIT-00A8A8?style=flat-square&labelColor=0E2A33)
 
-**[dnsrace](https://github.com/Yousef-Mohamed22/dnsrace)** finds the fastest DNS resolver for your own connection, then applies it in one click on desktop. It measures public resolvers from your machine, ranks them by real lookup latency, and checks DNSSEC validation and NXDOMAIN hijacking. A resolver that accepts a bogus DNSSEC answer is never recommended.
+finds the fastest DNS resolver for your own connection, then applies it in one click on desktop. It measures public resolvers from your machine, ranks them by real lookup latency, and checks DNSSEC validation and NXDOMAIN hijacking. A resolver that accepts a bogus DNSSEC answer is never recommended.
 
 - Runs on Linux, Windows, macOS and Android 8.0+, with a headless CLI
 - Benchmarks over UDP, TCP, DNS-over-TLS and DNS-over-HTTPS
@@ -17,7 +17,7 @@ I write Rust, contribute to Linux gaming tools, and test and debug the layers th
 - Arabic interface with full right-to-left layout
 - No telemetry, no account, no root
 
-<a href="https://github.com/Yousef-Mohamed22/dnsrace"><img src="https://github.com/user-attachments/assets/486b0131-caeb-4f0d-a6bd-bb2033ae7d20" alt="dnsrace main window" width="100%"></a>
+<img width="1366" height="768" alt="dnsrace EN" src="https://github.com/user-attachments/assets/b6d19698-d902-47fa-9d23-7fc6b1cabf09" />
 
 ## Open source
 
