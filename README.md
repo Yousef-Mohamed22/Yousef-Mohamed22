@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/Yousef-Mohamed22/Yousef-Mohamed22/main/assets/banner.svg" alt="Yousef Mohamed, Rust developer and Linux enthusiast" width="100%">
 
-I write Rust, contribute to Linux gaming tools, and test and debug the layers that run Windows software on Linux: Wine, Proton, DXVK, WineD3D, D7VK and DxWrapper. I use CachyOS with KDE Plasma on Wayland.
+I write Rust apps like dnsrace.
 
 ## [dnsrace](https://github.com/Yousef-Mohamed22/dnsrace)
 
@@ -17,22 +17,10 @@ finds the fastest DNS resolver for your own connection, then applies it in one c
 - Arabic interface with full right-to-left layout
 - No telemetry, no account, no root
 
-## Open source
-
-Merged pull requests:
-
-- **[Goverlay](https://github.com/benjamimgois/goverlay)**, a graphical interface for configuring Linux gaming tools
-  - [#490](https://github.com/benjamimgois/goverlay/pull/490): right-click on a game card opens its actions menu
-  - [#491](https://github.com/benjamimgois/goverlay/pull/491): create the About, Blacklist and Howto dialogs on demand to speed up startup
-- **[Faugus Launcher](https://github.com/Faugus/faugus-launcher)**, an app for running Windows games with UMU-Launcher
-  - [#1069](https://github.com/Faugus/faugus-launcher/pull/1069): fix shortcut launch handling, backup collisions and stale metadata
-
 ## Stack
 
 | Area | Tools |
 | :--- | :--- |
-| Languages | Rust, Bash, Zsh |
-| Linux | CachyOS, KDE Plasma, Wayland, systemd |
-| Compatibility layers | Wine, Proton, DXVK, WineD3D, D7VK, DxWrapper |
-| Networking | DNS (UDP, TCP, DoT, DoH), DNSSEC, NetworkManager, systemd-resolved |
+| Programming languages | Rust, Pascal and Python |
+| Networking | DNS (UDP, TCP, DoT, DoH) and DNSSEC |
 | Tooling | Cargo, Git, AppImage |
